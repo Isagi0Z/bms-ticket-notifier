@@ -1,21 +1,5 @@
 {
   "shows": {
-    "PCAN|48536|20261218|PRIME": {
-      "venue": "PVR: VR Chennai, Anna Nagar",
-      "time": "01:05 PM",
-      "date": "20261218",
-      "cat": "PRIME",
-      "price": "270.98",
-      "status": "1"
-    },
-    "PCAN|48536|20261218|CLASSIC": {
-      "venue": "PVR: VR Chennai, Anna Nagar",
-      "time": "01:05 PM",
-      "date": "20261218",
-      "cat": "CLASSIC",
-      "price": "121.74",
-      "status": "1"
-    },
     "PCAN|48537|20261218|PRIME": {
       "venue": "PVR: VR Chennai, Anna Nagar",
       "time": "04:35 PM",
@@ -38,7 +22,7 @@
       "date": "20261218",
       "cat": "PRIME",
       "price": "270.98",
-      "status": "1"
+      "status": "0"
     },
     "PCAN|48538|20261218|CLASSIC": {
       "venue": "PVR: VR Chennai, Anna Nagar",
@@ -62,7 +46,7 @@
       "date": "20261218",
       "cat": "CLASSIC",
       "price": "121.74",
-      "status": "1"
+      "status": "0"
     }
   },
   "dates": {
